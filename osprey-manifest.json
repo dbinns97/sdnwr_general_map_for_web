@@ -1,0 +1,26 @@
+{
+ "generator": "Osprey for QGIS",
+ "version": "1.0.2",
+ "map_id": "a4f9ffbab93040ba",
+ "files": [
+  ".nojekyll",
+  "data/bureau_of_land_managemen_796fb8.js",
+  "data/california_department_of_a2630c.js",
+  "data/city_of_chula_vista_kmz_a04830.js",
+  "data/city_of_san_diego_kmz_e281f1.js",
+  "data/county_kmz_ca2ea4.js",
+  "data/lines_1f7ce3.js",
+  "data/points_b67179.js",
+  "data/polygons_a73b6b.js",
+  "data/resource_areas_to_avoid__bff2dd.js",
+  "data/sdmmp_all_species_on_ref_dbcff2.js",
+  "data/sdnwr_boundary_updated_m_7d03ab.js",
+  "data/sweetwater_authority_kmz_aa82e3.js",
+  "data/the_nature_conservancy_k_ef0e59.js",
+  "index.html",
+  "osprey-manifest.json",
+  "osprey.config.js",
+  "osprey/osprey.css",
+  "osprey/osprey.js"
+ ]
+}
