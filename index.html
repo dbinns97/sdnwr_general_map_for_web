@@ -4,13 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Refuge map for editing</title>
-<meta name="generator" content="Osprey 1.0.2 for QGIS">
-<link rel="stylesheet" href="osprey/osprey.css">
+<meta name="generator" content="Osprey 1.0.4 for QGIS">
 </head>
 <body>
 <div id="map"></div>
-<script src="osprey/osprey.js"></script>
-<script src="osprey.config.js"></script>
-<script>O.start();</script>
+<script>
+/* The map settings are always fetched fresh; they point to the other files with version
+   stamps, so after an export every viewer gets the new layers right away. */
+window.O = {c: function (c) { O.cfg = c; }};
+(function () {
+  var fail = function () { document.getElementById("map").textContent = "The map could not be loaded. Check your connection and reload the page."; };
+  var js = function (src, done) { var s = document.createElement("script"); s.src = src; s.onload = done; s.onerror = fail; document.head.appendChild(s); };
+  js("osprey.config.js?t=" + Date.now(), function () {
+    var v = (O.cfg && O.cfg.rt) || "", left = 2, go = function () { if (--left === 0) O.start(); };
+    var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "osprey/osprey.css?v=" + v; l.onload = go; l.onerror = go; document.head.appendChild(l);
+    js("osprey/osprey.js?v=" + v, go);
+  });
+})();
+</script>
 </body>
 </html>
